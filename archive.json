@@ -1332,6 +1332,12 @@
       "new_count": 24,
       "ongoing_count": 1201,
       "expired_count": 108
+    },
+    {
+      "date": "2026-12-03",
+      "new_count": 1,
+      "ongoing_count": 1215,
+      "expired_count": 10
     }
   ],
   "title": "🏛️ 정부지원사업 모니터"
